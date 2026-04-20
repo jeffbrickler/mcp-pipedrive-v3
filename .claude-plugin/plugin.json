@@ -1,0 +1,12 @@
+{
+  "name": "pipedrive-v3",
+  "version": "1.0.0",
+  "description": "Pipedrive CRM integration with 100 tools via direct REST API. Simplest setup — only needs your API token. Run /pipedrive-v3-setup after install.",
+  "author": {
+    "name": "CADTALK",
+    "url": "https://cadtalk.com"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": ["pipedrive", "crm", "sales", "deals", "contacts", "mcp"],
+  "skills": ["./skills/pipedrive-v3-setup"]
+}
